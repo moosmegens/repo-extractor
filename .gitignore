@@ -1,0 +1,42 @@
+# ---- Go ----
+# Built executables (see README: go build -o bin/...)
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries, coverage, profiling
+*.test
+*.out
+*.prof
+coverage.*
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directory (uncomment if you use `go mod vendor` and don't want to commit it)
+# vendor/
+
+# Environment files
+.env
+
+# ---- GoLand / JetBrains ----
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+cmake-build-*/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Project: generated / personal config ----
+# Uncomment to keep generated org lists and your own repo lists out of git:
+# *.conf
+# !repos.example.conf
