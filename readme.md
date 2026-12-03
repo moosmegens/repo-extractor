@@ -1,5 +1,7 @@
 # school-repo-extractor
 
+ai notice: 100% made with claude
+
 Two small Go command-line tools for copying GitHub repos into your own account:
 
 | Tool | What it does |
